@@ -3,7 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:192A56,100:0EA5E9&amp;height=220&amp;section=header&amp;text=Abhishek%20Kumar&amp;fontColor=ffffff&amp;fontSize=50&amp;fontAlignY=35&amp;desc=AI%20Native%20Developer%20%7C%20Machine%20Learning%20%26%20AI%20Engineer&amp;descSize=18&amp;descAlignY=55&amp;animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:192A56,100:0EA5E9&height=220&section=header&text=Abhishek%20Kumar&fontColor=ffffff&fontSize=50&fontAlignY=35&desc=AI%20Native%20Developer%20%7C%20Machine%20Learning%20%26amp%3B%20AI%20Engineer&descSize=18&descAlignY=55&animation=fadeIn" width="100%"/>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
@@ -11,7 +11,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=0EA5E9&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=true&amp;width=750&amp;height=100&amp;separator=~&amp;lines=Building+Production-Grade+AI+%26+Agentic+Systems+%F0%9F%9A%80~Enterprise+Hybrid+GraphRAG+%7C+15K%2B+Daily+Queries+%E2%9A%A1~Real-Time+Speaker+Recognition+(94%25+Acc+%7C+250%2B+Users)+%F0%9F%8E%A4~YOLOv8%2Fv11+Vision+Pipelines+%7C+Autonomous+Agents+%F0%9F%A4%96" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&separator=~&lines=Building+Production-Grade+AI+%26+Agentic+Systems+%F0%9F%9A%80~Enterprise+Hybrid+GraphRAG+%7C+15K%2B+Daily+Queries+%E2%9A%A1~Real-Time+Speaker+Recognition+(94%25+Acc+%7C+250%2B+Users)+%F0%9F%8E%A4~YOLOv8%2Fv11+Vision+Pipelines+%7C+Autonomous+Agents+%F0%9F%A4%96" alt="Typing SVG" /></a>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
@@ -19,10 +19,10 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhish12345&amp;label=Profile%20Views&amp;color=0EA5E9&amp;style=for-the-badge" alt="Profile Views" />&nbsp;
-  <a href="https://abhi-portfolio-green.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Portfolio-00FF9C?style=for-the-badge&amp;logo=vercel&amp;logoColor=black" alt="Live Portfolio"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/abhishek-kumar-a26b3522a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:abhishekkumarnwd71@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"/></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=abhish12345&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views" />&nbsp;
+  <a href="https://abhi-portfolio-green.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Portfolio"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/abhishek-kumar-a26b3522a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:abhishekkumarnwd71@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
   <img src="https://img.shields.io/badge/Noida,_India-📍-192A56?style=for-the-badge" alt="Location"/>
 </div>
 
@@ -275,11 +275,11 @@ fun_fact: "I build voice biometrics that can isolate and identify your voice amo
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!-- CONTRIBUTION GRAPH -->
+<!-- GITHUB STATS & STREAK -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhish12345&amp;bg_color=0D1117&amp;color=0EA5E9&amp;line=0EA5E9&amp;point=FF6B6B&amp;area=true&amp;area_color=192A56&amp;hide_border=true&amp;custom_title=Contribution%20Activity" width="95%" alt="Activity Graph"/>
+  <img src="https://streak-stats.demolab.com?user=abhish12345&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=FF6B6B&currStreakLabel=0EA5E9" alt="GitHub Streak" />
 </div>
 
 <br/>
@@ -293,19 +293,19 @@ fun_fact: "I build voice biometrics that can isolate and identify your voice amo
 <div align="center">
 
   <a href="https://abhi-portfolio-green.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_Interactive_Portfolio-00FF9C?style=for-the-badge&amp;logo=safari&amp;logoColor=black" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Explore_Interactive_Portfolio-00FF9C?style=for-the-badge&logo=safari&logoColor=black" alt="Portfolio"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/abhishek-kumar-a26b3522a/" target="_blank">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
   <a href="mailto:abhishekkumarnwd71@gmail.com">
-    <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/abhish12345">
-    <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 
 </div>
@@ -317,7 +317,7 @@ fun_fact: "I build voice biometrics that can isolate and identify your voice amo
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:192A56,100:0EA5E9&amp;height=120&amp;section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:192A56,100:0EA5E9&height=120&section=footer" width="100%"/>
 </div>
 
 <div align="center">
