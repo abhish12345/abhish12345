@@ -22,7 +22,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abhish12345&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views" />&nbsp;
-  <a href="https://abhi-portfolio-green.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Portfolio"/></a>&nbsp;
+  <a href="https://www.abhishekpandey.xyz/" target="_blank"><img src="https://img.shields.io/badge/Live_Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Portfolio"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/abhishek-kumar-a26b3522a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:abhishekkumarnwd71@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
   <img src="https://img.shields.io/badge/Noida,_India-📍-192A56?style=for-the-badge" alt="Location"/>
